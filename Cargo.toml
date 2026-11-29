@@ -1,0 +1,8 @@
+[package]
+name = "km3x-rdna1-compatibility"
+version = "1.4.0-alpha"
+edition = "2024"
+rust-version = "1.88"
+license = "GPL-3.0-or-later"
+description = "Experimental AMD RDNA1 graphics compatibility, shader translation and runtime optimization research."
+publish = false

@@ -1,0 +1,17 @@
+/target/
+/victory.toml
+/.env*
+/outputs/
+/work/
+/cache/
+/data/
+/saves/
+/captures/
+/dumps/
+*.exe
+*.dll
+*.pdb
+*.bin
+*.dmp
+*.log
+*.zip
